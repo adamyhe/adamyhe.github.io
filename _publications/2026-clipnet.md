@@ -1,6 +1,7 @@
 ---
 title: "Dissection of core promoter syntax through single nucleotide resolution modeling of transcription initiation"
 collection: publications
+first_author: true
 permalink: /publication/2026_clipnet
 date: 2026-03-01
 venue: 'Nature Genetics'

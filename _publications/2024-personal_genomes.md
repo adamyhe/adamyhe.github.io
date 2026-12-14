@@ -1,6 +1,7 @@
 ---
 title: "Training deep learning models on personalized genomic sequences improves variant effect prediction"
 collection: publications
+first_author: true
 permalink: /publication/2024_personal_genomes
 date: 2024-10-18
 venue: 'BioRxiv'

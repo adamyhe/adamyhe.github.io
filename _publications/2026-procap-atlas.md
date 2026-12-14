@@ -1,6 +1,7 @@
 ---
 title: "A comprehensive map of the sequence basis of transcription initiation in humans"
 collection: publications
+first_author: true
 permalink: /publication/2026_procap_atlas
 date: 2026-10-30
 venue: 'BioRxiv'
